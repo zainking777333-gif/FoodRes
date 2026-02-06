@@ -1,0 +1,180 @@
+body{
+background-color: rgb(176 176 174);
+}
+.navbar{
+  padding: 0;
+}
+.container-fluid{
+  min-height: 50px;
+  background-color: rgb(176 176 174);
+}
+.nav-link{
+  color: white;
+  margin-left: 10px;
+  font-family: Verdana, Geneva, Tahoma, sans-serif;
+  font-size: 18px;
+}
+.nav-link:hover{
+color: white;
+}
+
+.nav-link.nav-link.active{
+color: black;
+}
+.nav-link.active:hover{
+color: white;
+}
+.navbar-toggler-icon{
+  background-image: url(bars-solid-full.svg);
+}
+.navbar-brand{
+color: white;
+}
+
+.nav-link{
+margin-top: 10px;
+position: relative;
+left: 600px;
+color: black;
+}
+
+.navbar-brand{
+margin-left: 100px;
+margin-top: 20px;
+font-family:Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif;
+font-size: 30px;
+
+}
+.span1{
+margin-left: 20px;
+color: black;
+
+}
+.icons{
+margin-left: 800px;
+margin-top: 20px;
+font-size: 18px;
+}
+.img1{
+width: 60px;
+transform: rotate(-40deg);
+position: relative;
+right: 175px;
+bottom: 37px;
+}
+.img2{
+width: 700px;
+
+margin-left: 900px;
+border-radius: 50px;
+margin-top: -200px;
+opacity: 0.4;
+}
+.head1{
+font-weight: 800;
+font-size: 50px;
+color: white;
+margin-left: 200px;
+margin-top: 100px;
+font-family: Verdana, Geneva, Tahoma, sans-serif;
+}
+.span2{
+color: rgb(255 199 16);
+margin-left: 70px;
+}
+.parg1{
+margin-left: 200px;
+font-family: Verdana, Geneva, Tahoma, sans-serif;
+}
+.card1{
+margin-left: 30px;
+margin-top: -120px;
+}
+.btn1{
+margin-left: 100px;
+}
+.parg2{
+position: relative;
+top: 45px;
+}
+.card2{
+margin-left: 300px;
+margin-top: -235px;
+}
+.img3{
+height: 130px;
+}
+.card3{
+  margin-top: -235px;
+margin-left: 570px
+
+}
+.img4{
+height: 150px;
+}
+.btn2{
+margin-left: 1000px;
+position: relative;
+bottom: 100px;
+background-color: rgb(176 176 174);
+border: rgb(176 176 174) solid;
+font-size: 25px;
+}
+
+/* الخلفية */
+.overlay {
+    position: fixed;
+    inset: 0;
+    background: rgba(0, 0, 0, 0.5);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    opacity: 0;
+    pointer-events: none;
+    transition: opacity 0.3s ease;
+}
+
+/* المودال */
+.modal1 {
+    background: #fff;
+    padding: 25px;
+    width: 750px;
+    border-radius: 12px;
+    position: relative;
+
+    transform: scale(0.8);
+    transition: transform 0.3s ease;
+}
+
+/* زر الإغلاق */
+.close1 {
+    position: absolute;
+    top: 10px;
+    right: 10px;
+    background: none;
+    border: none;
+    font-size: 28px;
+}
+
+/* الحالة النشطة */
+.overlay.active {
+    opacity: 1;
+    pointer-events: auto;
+}
+
+.overlay.active .modal {
+    transform: scale(1);
+}
+.parg3{
+margin-left: 200px;
+margin-top: -50px;
+}
+.card4{
+margin-left: 400px;
+margin-top: -415px;
+}
+.card5{
+margin-top: 20px;
+margin-left: 200px;
+}
